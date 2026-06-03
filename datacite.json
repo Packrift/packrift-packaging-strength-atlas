@@ -1,0 +1,21 @@
+{
+  "creators": [
+    {
+      "name": "Packrift"
+    }
+  ],
+  "identifier": {
+    "identifier": "https://packrift-packaging-strength-atlas.vercel.app",
+    "identifierType": "URL"
+  },
+  "publicationYear": "2026",
+  "publisher": "Packrift",
+  "titles": [
+    {
+      "title": "Packrift Packaging Strength Evidence Atlas"
+    }
+  ],
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  }
+}

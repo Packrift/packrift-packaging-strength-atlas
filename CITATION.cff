@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Packrift Packaging Strength Evidence Atlas
+message: Cite this public Packrift catalog reference by URL.
+type: dataset
+url: https://packrift-packaging-strength-atlas.vercel.app
+date-released: 2026-06-01
+authors:
+  - name: Packrift

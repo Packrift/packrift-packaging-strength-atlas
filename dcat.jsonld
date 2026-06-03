@@ -1,0 +1,14 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "description": "Public Packrift packaging-strength and durability evidence reference.",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-packaging-strength-atlas.vercel.app/data/box-strength-records.csv",
+      "mediaType": "text/csv"
+    }
+  ],
+  "landingPage": "https://packrift-packaging-strength-atlas.vercel.app",
+  "title": "Packrift Packaging Strength Evidence Atlas"
+}

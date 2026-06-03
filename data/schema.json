@@ -1,0 +1,33 @@
+{
+  "fields": [
+    "sku",
+    "handle",
+    "title",
+    "family",
+    "product_type",
+    "strength_grade",
+    "strength_signals",
+    "board_family",
+    "material_signal",
+    "format_signal",
+    "dimension_band",
+    "length_in",
+    "width_in",
+    "height_in",
+    "longest_side_in",
+    "cube_in",
+    "cube_ft",
+    "reference_dim_weight_lb",
+    "snapshot_price",
+    "shipping_weight_lb",
+    "weight_density_lb_per_cuft",
+    "inventory_snapshot",
+    "merchant_status",
+    "merchant_availability",
+    "product_url",
+    "source_dimension_status",
+    "sku_page"
+  ],
+  "generated_at": "2026-06-01T18:50:23Z",
+  "title": "Packrift Packaging Strength Evidence Atlas"
+}

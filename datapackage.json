@@ -1,0 +1,18 @@
+{
+  "homepage": "https://packrift-packaging-strength-atlas.vercel.app",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "name": "packrift-packaging-strength-atlas",
+  "resources": [
+    {
+      "format": "csv",
+      "name": "box-strength-records",
+      "path": "data/box-strength-records.csv"
+    }
+  ],
+  "title": "Packrift Packaging Strength Evidence Atlas"
+}

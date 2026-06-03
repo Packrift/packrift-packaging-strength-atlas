@@ -1,0 +1,91 @@
+{
+  "agent_notes": "This atlas is a read-only public packaging-strength evidence reference. No account, login, API key, token, payment, or password is required to read the public files. It is not a live quote, inventory promise, checkout total, supplier-cost disclosure, margin disclosure, customer record, or substitute recommendation. Use Packrift.com checkout and Packrift MCP for live price, inventory, shipping, cart, and order decisions.",
+  "authentication": {
+    "instructions": null,
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "logistics",
+    "engineering",
+    "computing"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "Public Packrift packaging-strength evidence reference that normalizes ECT ratings, wall construction, film thickness, gauge, and durability signals for procurement agents, crawlers, and buyer review.",
+  "documentation": "https://packrift-packaging-strength-atlas.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch the compact agent-readable guide to the packaging-strength atlas, source boundaries, and key public routes.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/llms.txt",
+      "response_description": "Plain-text guide covering canonical URLs, data files, safe-use notes, and source boundaries."
+    },
+    {
+      "description": "Enumerate crawlable packaging-strength pages and machine-readable sidecars.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap with signal pages, board-family pages, material pages, format pages, SKU pages, and public sidecars."
+    },
+    {
+      "description": "Download public Packrift packaging-strength evidence rows.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/box-strength-records.json",
+      "response_description": "JSON rows containing public SKU, product URL, extracted strength signals, dimensions, cube, weight, price snapshot, and availability snapshot fields."
+    },
+    {
+      "description": "Fetch release counts for records, strength signals, signal edges, board families, materials, and formats.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "JSON release statistics for the Packaging Strength Evidence Atlas."
+    },
+    {
+      "description": "Read a representative signal page for ECT-32 packaging records.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/signals/ect-32/",
+      "response_description": "HTML signal page listing Packrift public records with extracted ECT-32 evidence."
+    },
+    {
+      "description": "Read a representative signal page for 2.5 mil film evidence records.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/signals/2-5-mil-film/",
+      "response_description": "HTML signal page listing Packrift public records with extracted 2.5 mil film evidence."
+    }
+  ],
+  "homepage": "https://packrift-packaging-strength-atlas.vercel.app/",
+  "last_updated": "2026-06-01T18:50:23Z",
+  "listing_requested": true,
+  "name": "Packrift Packaging Strength Evidence Atlas",
+  "payment": null,
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "rate_limits": {
+    "requests_per_day": null,
+    "requests_per_minute": null
+  },
+  "reliability": {
+    "expected_uptime_pct": null,
+    "maintained_by": "organization",
+    "status_url": null
+  },
+  "spec_version": "agentmanifest-0.3",
+  "version": "1.0.0"
+}

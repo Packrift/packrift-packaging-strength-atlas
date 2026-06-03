@@ -1,0 +1,14 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-packaging-strength-atlas.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "description_for_human": "Packrift public packaging-strength reference.",
+  "description_for_model": "Public Packrift ECT, burst-test, film thickness, gauge, wall-construction, and durability evidence records.",
+  "name_for_human": "Packrift Packaging Strength Evidence Atlas",
+  "name_for_model": "packrift_packaging_strength_atlas",
+  "schema_version": "v1"
+}

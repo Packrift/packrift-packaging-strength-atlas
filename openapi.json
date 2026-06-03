@@ -1,0 +1,24 @@
+{
+  "info": {
+    "title": "Packrift Packaging Strength Evidence Atlas",
+    "version": "2026-06-01"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/box-strength-records.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "JSON records"
+          }
+        },
+        "summary": "Fetch public packaging-strength records"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-packaging-strength-atlas.vercel.app"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Packrift Packaging Strength Evidence Atlas
+
+Public Packrift packaging-strength and durability evidence reference.
+
+- Records: https://packrift-packaging-strength-atlas.vercel.app/data/box-strength-records.json
+- CSV: https://packrift-packaging-strength-atlas.vercel.app/data/box-strength-records.csv
+- Methodology: https://packrift-packaging-strength-atlas.vercel.app/methodology/
+- Sitemap: https://packrift-packaging-strength-atlas.vercel.app/sitemap.xml

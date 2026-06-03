@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packrift Packaging Strength Evidence Atlas</title>
+  <meta name="description" content="Packrift public box strength and board grade atlas for ECT and burst-test coded corrugated packaging.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://packrift-packaging-strength-atlas.vercel.app">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt">
+  <style>
+:root{--ink:#17201d;--muted:#5b6862;--line:#d9e0dc;--paper:#fbfcf8;--soft:#eef5f0;--green:#1f6b4b;--blue:#255f8d;--gold:#8a6418}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line);background:#fff}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0}.brand{font-weight:800;color:var(--green)}nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.hero{padding:44px 0 34px;background:linear-gradient(180deg,#fff 0%,#f3f8f4 100%);border-bottom:1px solid var(--line)}h1{font-size:clamp(34px,5vw,58px);line-height:1.04;margin:0 0 16px;letter-spacing:0}.lede{max-width:900px;color:var(--muted);font-size:18px;margin:0 0 26px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}.stat b{display:block;font-size:28px}.stat span{color:var(--muted);font-size:13px}
+main{padding:28px 0 48px}.section{margin:0 0 32px}.section h2{font-size:24px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}.card h3{font-size:17px;margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}
+.table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.table th,.table td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}.table th{font-size:12px;text-transform:uppercase;color:var(--muted);background:var(--soft)}.table td{font-size:14px}.badge{display:inline-flex;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:3px 8px;font-size:12px;color:#2d4036}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.fact{border:1px solid var(--line);border-radius:8px;background:#fff;padding:13px}.fact span{display:block;color:var(--muted);font-size:12px}.fact b{font-size:18px}
+.detail{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;margin-bottom:18px}.detail h2{margin-top:0}.foot{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding:20px 0;background:#fff}
+@media(max-width:760px){.top{align-items:flex-start;flex-direction:column}.stats,.grid,.facts{grid-template-columns:1fr}.table{display:block;overflow:auto}.hero{padding-top:32px}}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Packrift Packaging Strength Evidence Atlas","description":"Packrift public box strength and board grade atlas for ECT and burst-test coded corrugated packaging.","url":"https://packrift-packaging-strength-atlas.vercel.app","publisher":{"@type":"Organization","name":"Packrift","url":"https://packrift.com"},"dateModified":"2026-06-01T18:50:23Z","license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://packrift-packaging-strength-atlas.vercel.app/data/box-strength-records.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://packrift-packaging-strength-atlas.vercel.app/data/box-strength-records.json"}]}</script>
+</head>
+<body>
+  <header><div class="wrap top"><a class="brand" href="/">Packrift Strength Evidence Atlas</a><nav><a href="/signals/">Signals</a><a href="/board-families/">Board families</a><a href="/materials/">Materials</a><a href="/formats/">Formats</a><a href="/data/">Data</a><a href="/methodology/">Methodology</a></nav></div></header>
+  
+<section class="hero"><div class="wrap">
+  <h1>Packrift Packaging Strength Evidence Atlas</h1>
+  <p class="lede">A public, crawlable reference for Packrift corrugated boxes and mailers with explicit board-strength signals. It normalizes ECT and burst-test references from product titles and tags, then joins them to dimensions, weight, cube, and Packrift product URLs.</p>
+  <div class="stats">
+    <div class="stat"><b>1,482</b><span>strength-coded SKUs</span></div>
+    <div class="stat"><b>14</b><span>strength grades</span></div>
+    <div class="stat"><b>6</b><span>board families</span></div>
+    <div class="stat"><b>5</b><span>box and mailer formats</span></div>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <section class="section">
+    <h2>Strength-coded Packrift packaging</h2>
+    <p>This atlas is designed for buyers, procurement agents, and packing/fulfillment researchers who need a public crosswalk between Packrift SKU titles and strength evidence such as ECT ratings, burst-test references, film thickness, gauge, wall construction, and durability language.</p>
+    <div class="grid"><article class="card"><h3><a href="/signals/ect-32/">ECT-32</a></h3><p>1,256 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/heavy-duty/">heavy duty</a></h3><p>191 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/double-wall/">double wall</a></h3><p>110 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/ect-48/">ECT-48</a></h3><p>106 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/ect-44/">ECT-44</a></h3><p>66 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/single-wall/">single wall</a></h3><p>46 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/tear-resistant/">tear resistant</a></h3><p>10 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/2-5-mil-film/">2.5 mil film</a></h3><p>8 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/ect-51/">ECT-51</a></h3><p>7 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/reinforced/">reinforced</a></h3><p>7 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/ect-90/">ECT-90</a></h3><p>1 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/industrial-grade/">industrial grade</a></h3><p>1 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/puncture-resistant/">puncture resistant</a></h3><p>1 records. Public SKU crosswalk by extracted strength or durability signal.</p></article>
+<article class="card"><h3><a href="/signals/triple-wall/">triple wall</a></h3><p>1 records. Public SKU crosswalk by extracted strength or durability signal.</p></article></div>
+  </section>
+  <section class="section">
+    <h2>Board families</h2>
+    <div class="grid"><article class="card"><h3><a href="/board-families/standard-single-wall/">Standard single-wall</a></h3><p>1,256 records. Normalized board-strength family for comparison and filtering.</p></article>
+<article class="card"><h3><a href="/board-families/heavy-duty-corrugated/">Heavy-duty corrugated</a></h3><p>113 records. Normalized board-strength family for comparison and filtering.</p></article>
+<article class="card"><h3><a href="/board-families/reinforced-single-wall/">Reinforced single-wall</a></h3><p>66 records. Normalized board-strength family for comparison and filtering.</p></article>
+<article class="card"><h3><a href="/board-families/durability-claim/">Durability Claim</a></h3><p>38 records. Normalized board-strength family for comparison and filtering.</p></article>
+<article class="card"><h3><a href="/board-families/film-thickness-or-gauge/">Film Thickness Or Gauge</a></h3><p>8 records. Normalized board-strength family for comparison and filtering.</p></article>
+<article class="card"><h3><a href="/board-families/extra-heavy-corrugated/">Extra-heavy corrugated</a></h3><p>1 records. Normalized board-strength family for comparison and filtering.</p></article></div>
+  </section>
+  <section class="section">
+    <h2>Sample records</h2>
+    <table class="table"><thead><tr><th>SKU</th><th>Product</th><th>Strength</th><th>Board family</th><th>Longest side</th><th>Snapshot price</th></tr></thead><tbody><tr><td><a href="/sku/epm10132-10x13x2-expansion-poly-mailers-2-5-mil-self-seal-white-case-of-100/">EPM10132</a></td><td>10x13x2 Expansion Poly Mailers 2.5 Mil Self-Seal White - Case of 100</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>13 in</td><td>$13.42</td></tr>
+<tr><td><a href="/sku/epm11132-11x13x2-expansion-poly-mailers-2-5-mil-self-seal-white-100-case/">EPM11132</a></td><td>11x13x2 Expansion Poly Mailers 2.5 Mil Self-Seal White 100/Case</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>13 in</td><td>$18.03</td></tr>
+<tr><td><a href="/sku/epm11134-11x13x4-expansion-poly-mailers-2-5-mil-self-seal-tear-proof-case-of-100/">EPM11134</a></td><td>11x13x4&quot; Expansion Poly Mailers 2.5 Mil - Self-Seal, Tear-Proof, Case of 100</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>13 in</td><td>$14.96</td></tr>
+<tr><td><a href="/sku/epm13162-13x16x2-expansion-poly-mailers-2-5-mil-self-seal-white-case-of-100/">EPM13162</a></td><td>13x16x2&quot; Expansion Poly Mailers 2.5 Mil Self-Seal White - Case of 100</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>16 in</td><td>$24.68</td></tr>
+<tr><td><a href="/sku/epm13164-13x16x4-white-expansion-poly-mailers-2-5-mil-self-seal-case-of-100/">EPM13164</a></td><td>13x16x4&quot; White Expansion Poly Mailers, 2.5 Mil Self-Seal, Case of 100</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>16 in</td><td>$21.32</td></tr>
+<tr><td><a href="/sku/epm15204-15x20x4-expansion-poly-mailers-2-5-mil-self-seal-case-of-100/">EPM15204</a></td><td>15x20x4&quot; Expansion Poly Mailers, 2.5 Mil, Self-Seal, Case of 100</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>20 in</td><td>$28.38</td></tr>
+<tr><td><a href="/sku/epm20244-20x24x4-expansion-poly-mailers-2-5-mil-self-seal-white-100-case/">EPM20244</a></td><td>20x24x4 Expansion Poly Mailers 2.5 Mil Self-Seal White, 100/Case</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>24 in</td><td>$45.47</td></tr>
+<tr><td><a href="/sku/epm26285-26x28x5-expansion-poly-mailers-2-5-mil-self-seal-white-case-of-100/">EPM26285</a></td><td>26x28x5&quot; Expansion Poly Mailers 2.5 Mil Self-Seal White - Case of 100</td><td><span class="badge">2.5 mil film</span></td><td>Film Thickness Or Gauge</td><td>28 in</td><td>$64.17</td></tr>
+<tr><td><a href="/sku/10212ssfol-10-7-8x2x12-1-4-ect-32-self-seal-side-load-box-25-pack/">10212SSFOL</a></td><td>10 7/8x2x12 1/4&quot; ECT-32 Self Seal Side Load Box - 25 Pack</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>12.25 in</td><td>$84.42</td></tr>
+<tr><td><a href="/sku/t10657outer-10-5x6-5x57-telescoping-outer-boxes-ect-32-kraft-adjustable-tall-cartons-15-pack/">T10657OUTER</a></td><td>10.5x6.5x57&quot; Telescoping Outer Boxes ECT-32 Kraft - Adjustable Tall Cartons, 15-Pack</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>57 in</td><td>$94.17</td></tr>
+<tr><td><a href="/sku/10103-10x10x3-ect-32-kraft-corrugated-boxes-shallow-depth-shipping-bundle-of-25/">10103</a></td><td>10x10x3 ECT-32 Kraft Corrugated Boxes - Shallow Depth Shipping, Bundle of 25</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$18.55</td></tr>
+<tr><td><a href="/sku/mfl10104-10x10x4-white-deluxe-literature-mailers-ect-32-b-corrugated-50-pack/">MFL10104</a></td><td>10x10x4 White Deluxe Literature Mailers ECT-32-B Corrugated - 50 Pack</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$99.96</td></tr>
+<tr><td><a href="/sku/10108-10x10x8-ect-32-kraft-corrugated-boxes-bundle-of-25/">10108</a></td><td>10x10x8 ECT-32 Kraft Corrugated Boxes - Bundle of 25</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$20.48</td></tr>
+<tr><td><a href="/sku/binmt1012k-10x12x4-5-kraft-corrugated-bin-boxes-ect-32-parts-storage-25-pack/">BINMT1012K</a></td><td>10x12x4.5&quot; Kraft Corrugated Bin Boxes - ECT-32 Parts Storage, 25-Pack</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>12 in</td><td>$36.57</td></tr>
+<tr><td><a href="/sku/binmt1012-10x12x4-5-white-corrugated-bin-boxes-ect-32-b-parts-storage-bundle-of-25/">BINMT1012</a></td><td>10x12x4.5&quot; White Corrugated Bin Boxes - ECT-32-B Parts Storage, Bundle of 25</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>12 in</td><td>$22.30</td></tr>
+<tr><td><a href="/sku/m1022-10x2x2-ect-32-b-white-corrugated-mailers-crush-resistant-50-pack/">M1022</a></td><td>10x2x2 ECT-32-B White Corrugated Mailers - Crush Resistant, 50-Pack</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$17.68</td></tr>
+<tr><td><a href="/sku/m1031-10x3x1-ect-32-b-white-corrugated-mailers-crush-resistant-50-bundle/">M1031</a></td><td>10x3x1 ECT-32-B White Corrugated Mailers - Crush Resistant, 50/Bundle</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$28.04</td></tr>
+<tr><td><a href="/sku/m1032-10x3x2-ect-32-b-white-corrugated-mailers-crush-resistant-50-pack/">M1032</a></td><td>10x3x2 ECT-32-B White Corrugated Mailers - Crush Resistant, 50-Pack</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$18.89</td></tr>
+<tr><td><a href="/sku/m1033-10x3x3-ect-32-b-white-corrugated-mailers-crush-resistant-50-bundle/">M1033</a></td><td>10x3x3 ECT-32-B White Corrugated Mailers - Crush Resistant, 50/Bundle</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$26.12</td></tr>
+<tr><td><a href="/sku/m1033k-10x3x3-kraft-corrugated-mailers-ect-32-crush-resistant-50-bundle/">M1033K</a></td><td>10x3x3 Kraft Corrugated Mailers ECT-32 Crush Resistant 50/Bundle</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$55.46</td></tr>
+<tr><td><a href="/sku/mlr6-10x4-7-8x3-3-4-ect-32-b-white-corrugated-mailers-crush-resistant-50-pack/">MLR6</a></td><td>10x4 7/8x3 3/4&quot; ECT-32-B White Corrugated Mailers - Crush Resistant, 50-Pack</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$37.79</td></tr>
+<tr><td><a href="/sku/m1042-10x4x2-ect-32-white-corrugated-mailers-crush-resistant-50-count-bundle/">M1042</a></td><td>10x4x2 ECT-32 White Corrugated Mailers - Crush Resistant, 50-Count Bundle</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$22.88</td></tr>
+<tr><td><a href="/sku/m1042k-10x4x2-kraft-corrugated-mailers-ect-32-crush-resistant-50-bundle/">M1042K</a></td><td>10x4x2 Kraft Corrugated Mailers ECT-32 Crush Resistant - 50/Bundle</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$37.79</td></tr>
+<tr><td><a href="/sku/m1043-10x4x3-ect-32-b-white-corrugated-mailers-crush-resistant-bundle-of-50/">M1043</a></td><td>10x4x3 ECT-32-B White Corrugated Mailers - Crush Resistant, Bundle of 50</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$26.99</td></tr>
+<tr><td><a href="/sku/ml1043-10x4x3-white-literature-mailers-ect-32-b-corrugated-50-count-bundle/">ML1043</a></td><td>10x4x3 White Literature Mailers, ECT-32-B Corrugated, 50-Count Bundle</td><td><span class="badge">ECT-32</span></td><td>Standard single-wall</td><td>10 in</td><td>$48.15</td></tr></tbody></table>
+  </section>
+</main>
+
+  <footer class="foot"><div class="wrap">Built from Packrift public catalog product graph snapshot at 2026-06-01T18:50:23Z. Public reference only; Packrift.com product and checkout pages remain the buying source of truth.</div></footer>
+</body>
+</html>
